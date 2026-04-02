@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ads4you — AI Automation Studio | Wakad, Pune</title>
+<meta name="description" content="AI Automation Studio in Pune. WhatsApp bots, workflow automation, AI chatbots & more. Udyam Registered. Get a free consultation today."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+<style>
+
+/* ══════════════════════════════════════════
+   THEME TOKENS
+══════════════════════════════════════════ */
+:root,[data-theme="dark"]{
+  --bg:#0A0A0F;
+  --bg2:#0f1623;
+  --bg3:#111827;
+  --card:rgba(255,255,255,0.04);
+  --card-solid:#16213a;
+  --text:#FFFFFF;
+  --text2:#A8B2C1;
+  --text3:rgba(255,255,255,0.6);
+  --nav-bg:rgba(10,10,15,0.0);
+  --nav-bg-mob:rgba(10,10,15,0.97);
+  --nav-scrolled:rgba(10,10,15,0.95);
+  --nav-shadow:0 4px 30px rgba(0,0,0,0.5);
+  --nav-border:rgba(249,115,22,0.2);
+  --mm-bg:#111827;
+  --hero-grad:radial-gradient(ellipse 80% 60% at 50% -10%,rgba(249,115,22,.14) 0%,transparent 70%),radial-gradient(ellipse 50% 50% at 80% 80%,rgba(245,166,35,.08) 0%,transparent 60%),linear-gradient(180deg,#0A0A0F 0%,#0f1623 100%);
+  --hero-grid:rgba(249,115,22,0.05);
+  --creds-bg:linear-gradient(135deg,#0A0A0F 0%,#111827 100%);
+  --border:rgba(249,115,22,0.18);
+  --border-soft:rgba(255,255,255,0.1);
+  --glow:rgba(249,115,22,0.12);
+  --orange:#f97316;
+  --gold:#f5a623;
+  --toggle-bg:#f97316;
+  --input-bg:rgba(255,255,255,0.05);
+  --input-border:rgba(255,255,255,0.12);
+  --footer-div:rgba(255,255,255,0.07);
+  --orb1:rgba(249,115,22,0.12);
+  --orb2:rgba(245,166,35,0.10);
+  --card-shadow:0 20px 50px rgba(249,115,22,0.15);
+  --badge-bg:rgba(249,115,22,0.10);
+  --outline-border:rgba(255,255,255,0.25);
+  --outline-hover:rgba(255,255,255,0.08);
+  --step-shadow:0 0 24px rgba(249,115,22,0.35);
+}
+[data-theme="light"]{
+  --bg:#FAFAF8;
+  --bg2:#F4F0EB;
+  --bg3:#EDE8E0;
+  --card:#FFFFFF;
+  --card-solid:#FFFFFF;
+  --text:#1A1A2E;
+  --text2:#5A6478;
+  --text3:#5A6478;
+  --nav-bg:rgba(255,255,255,0.0);
+  --nav-bg-mob:rgba(255,255,255,1);
+  --nav-scrolled:rgba(255,255,255,0.97);
+  --nav-shadow:0 2px 20px rgba(0,0,0,0.08);
+  --nav-border:rgba(255,107,43,0.15);
+  --mm-bg:#FFFFFF;
+  --hero-grad:linear-gradient(135deg,#fff8f3 0%,#fef3e8 30%,#fdf0f5 60%,#f0f4ff 100%);
+  --hero-grid:rgba(249,115,22,0.07);
+  --creds-bg:linear-gradient(135deg,#fef9f5 0%,#f0f4ff 100%);
+  --border:rgba(255,107,43,0.20);
+  --border-soft:rgba(26,26,46,0.10);
+  --glow:rgba(249,115,22,0.10);
+  --orange:#f97316;
+  --gold:#f5a623;
+  --toggle-bg:#FFD700;
+  --input-bg:rgba(26,26,46,0.04);
+  --input-border:rgba(26,26,46,0.15);
+  --footer-div:rgba(26,26,46,0.10);
+  --orb1:rgba(249,115,22,0.08);
+  --orb2:rgba(245,166,35,0.07);
+  --card-shadow:0 20px 50px rgba(249,115,22,0.10);
+  --badge-bg:rgba(249,115,22,0.08);
+  --outline-border:rgba(26,26,46,0.25);
+  --outline-hover:rgba(26,26,46,0.05);
+  --step-shadow:0 0 24px rgba(249,115,22,0.28);
+}
+
+/* ══════════════════════════════════════════
+   RESET & BASE
+══════════════════════════════════════════ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.65;overflow-x:hidden;transition:background .4s ease,color .3s ease}
+::selection{background:var(--orange);color:#fff}
+h1,h2,h3,h4{font-family:'Syne',sans-serif;line-height:1.15;font-weight:800;color:var(--text)}
+h1{font-size:clamp(2rem,5vw,4rem)}
+h2{font-size:clamp(1.9rem,4vw,3rem)}
+h3{font-size:clamp(1.15rem,2.5vw,1.5rem)}
+p{font-size:1.05rem;color:var(--text2)}
+a{color:inherit}
+
+/* ══════════════════════════════════════════
+   UTILITIES
+══════════════════════════════════════════ */
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section{padding:100px 0}
+.section-label{display:inline-block;font-family:'Syne',sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);border:1px solid var(--border);padding:6px 18px;border-radius:50px;margin-bottom:20px;background:var(--badge-bg)}
+.section-title{margin-bottom:16px;color:var(--text)}
+.section-sub{max-width:600px;font-size:1.1rem;color:var(--text2)}
+.text-center{text-align:center}
+.mx-auto{margin-left:auto;margin-right:auto}
+.tag-orange{color:var(--orange)}
+
+/* ══════════════════════════════════════════
+   BUTTONS
+══════════════════════════════════════════ */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Syne',sans-serif;font-weight:700;font-size:.95rem;padding:14px 30px;border-radius:50px;cursor:pointer;text-decoration:none;transition:all .35s cubic-bezier(.4,0,.2,1);border:none;letter-spacing:.04em}
+.btn-primary{background:linear-gradient(135deg,var(--orange),var(--gold));color:#fff}
+.btn-primary:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 8px 32px rgba(249,115,22,.45)}
+.btn-outline{background:transparent;color:var(--text);border:2px solid var(--outline-border)}
+.btn-outline:hover{background:var(--outline-hover);border-color:var(--orange);color:var(--orange)}
+.btn-wa{background:#25d366;color:#fff}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(37,211,102,.4)}
+
+/* ══════════════════════════════════════════
+   THEME TOGGLE
+══════════════════════════════════════════ */
+.theme-toggle{position:relative;width:56px;height:28px;cursor:pointer;background:var(--toggle-bg);border-radius:50px;border:none;transition:background .3s ease;flex-shrink:0;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.toggle-thumb{position:absolute;top:4px;width:20px;height:20px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:.75rem;line-height:1;transition:left .3s ease;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+[data-theme="dark"] .toggle-thumb{left:32px}
+[data-theme="light"] .toggle-thumb{left:4px}
+.theme-toggle:hover{opacity:.9;transform:scale(1.05)}
+
+/* ══════════════════════════════════════════
+   NAVBAR
+══════════════════════════════════════════ */
+#navbar{position:fixed;top:0;left:0;width:100%;z-index:1000;transition:all .35s cubic-bezier(.4,0,.2,1);padding:20px 0;background:var(--nav-bg)}
+@media(max-width:768px){#navbar{background:var(--nav-bg-mob);backdrop-filter:blur(12px);padding:14px 0}}
+#navbar.scrolled{background:var(--nav-scrolled);backdrop-filter:blur(18px);padding:12px 0;box-shadow:var(--nav-shadow);border-bottom:1px solid var(--nav-border)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.35rem;text-decoration:none;letter-spacing:-.01em}
+.logo-ads{color:#ffffff}.logo-4{color:#f97316;display:inline-block;animation:shimmer4 2.5s ease 1s 1}
+.logo-you{color:#ffffff}
+[data-theme="light"] .logo-ads,[data-theme="light"] .logo-you{color:#1A1A2E}
+@keyframes shimmer4{0%,100%{text-shadow:none}50%{text-shadow:0 0 20px rgba(249,115,22,1),0 0 40px rgba(249,115,22,.5)}}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{text-decoration:none;color:var(--text2);font-size:.9rem;font-weight:500;transition:color .35s ease}
+.nav-links a:hover{color:var(--orange)}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--text);transition:all .3s;border-radius:2px}
+
+/* Mobile menu */
+.mobile-menu{display:none;position:fixed;top:0;left:0;width:100%;height:100vh;background:var(--mm-bg);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:32px;transition:background .4s ease}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:700;text-decoration:none;color:var(--text);transition:color .2s}
+.mobile-menu a:hover{color:var(--orange)}
+.mobile-close{position:absolute;top:24px;right:24px;font-size:2rem;cursor:pointer;color:var(--text2)}
+.mobile-toggle-row{display:flex;align-items:center;gap:12px;margin-top:4px}
+.mobile-toggle-label{font-family:'Syne',sans-serif;font-size:.85rem;color:var(--text2)}
+
+/* ══════════════════════════════════════════
+   HERO
+══════════════════════════════════════════ */
+#hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:90px}
+.hero-bg{position:absolute;inset:0;background:var(--hero-grad);transition:background .4s ease}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--hero-grid) 1px,transparent 1px),linear-gradient(90deg,var(--hero-grid) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse at center,black 30%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at center,black 30%,transparent 70%)}
+.hero-content{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--badge-bg);border:1px solid var(--border);padding:8px 18px;border-radius:50px;font-size:.85rem;margin-bottom:28px;animation:fadeUp .6s both;color:var(--text2)}
+.badge-dot{width:8px;height:8px;background:var(--orange);border-radius:50%;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+.hero-title{animation:fadeUp .7s .1s both;color:var(--text)}
+.hero-title em{font-style:normal;color:var(--orange)}
+.hero-desc{margin:24px 0 36px;font-size:1.15rem;animation:fadeUp .7s .2s both;max-width:520px;color:var(--text2)}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;animation:fadeUp .7s .3s both}
+.hero-stats{display:flex;gap:32px;margin-top:48px;flex-wrap:wrap;animation:fadeUp .7s .4s both}
+.hero-stat-item{display:flex;flex-direction:column}
+.hero-stat-num{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;color:var(--orange)}
+.hero-stat-label{font-size:.8rem;color:var(--text2);text-transform:uppercase;letter-spacing:.12em}
+.hero-visual{position:relative;animation:fadeUp .8s .2s both}
+.hero-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;position:relative;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.06);transition:all .35s ease;cursor:default}
+.hero-card:hover{transform:translateY(-4px) scale(1.02);border-color:var(--orange);box-shadow:0 12px 32px rgba(249,115,22,.2)}
+.hero-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--orange),var(--gold))}
+.hero-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(249,115,22,.04),transparent);opacity:0;transition:opacity .35s ease}
+.hero-card:hover::after{opacity:1}
+.hero-card-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;margin-bottom:6px;color:var(--text)}
+.hero-card-val{font-size:1.8rem;font-weight:800;font-family:'Syne',sans-serif;color:var(--orange)}
+.hero-card-sub{font-size:.8rem;color:var(--text2);margin-top:4px}
+.hero-cards-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.floating-orb{position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none;animation:float 6s ease-in-out infinite}
+.orb1{width:300px;height:300px;background:var(--orb1);top:-80px;right:-80px}
+.orb2{width:200px;height:200px;background:var(--orb2);bottom:-40px;left:-40px;animation-delay:3s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+/* ══════════════════════════════════════════
+   MARQUEE
+══════════════════════════════════════════ */
+.marquee-strip{background:linear-gradient(135deg,var(--orange),var(--gold));padding:14px 0;overflow:hidden}
+.marquee-track{display:flex;animation:marquee 25s linear infinite;white-space:nowrap}
+.marquee-item{padding:0 40px;font-family:'Syne',sans-serif;font-weight:700;font-size:.9rem;letter-spacing:.1em;color:#fff;text-transform:uppercase;display:flex;align-items:center;gap:14px;flex-shrink:0}
+.marquee-item::after{content:'✦';opacity:.6}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ══════════════════════════════════════════
+   ABOUT
+══════════════════════════════════════════ */
+#about{background:var(--bg2)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about-text p{margin-bottom:18px;color:var(--text2)}
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+.cred-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:6px;transition:all .35s cubic-bezier(.4,0,.2,1);box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.cred-card:hover{border-color:var(--orange);transform:translateY(-3px);box-shadow:0 8px 24px var(--glow)}
+.cred-icon{font-size:1.6rem;margin-bottom:4px}
+.cred-name{font-family:'Syne',sans-serif;font-weight:700;font-size:.95rem;color:var(--text)}
+.cred-desc{font-size:.82rem;color:var(--text2);line-height:1.4}
+.about-big-card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:40px;position:relative;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.06)}
+.about-big-card::after{content:'';position:absolute;bottom:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.12),transparent)}
+.mission-text{font-family:'Syne',sans-serif;font-size:1.35rem;font-weight:600;line-height:1.5;color:var(--text);margin-bottom:24px}
+.mission-text span{color:var(--orange)}
+.udyam-badge{display:inline-flex;align-items:center;gap:10px;background:var(--badge-bg);border:1px solid var(--border);padding:10px 18px;border-radius:10px;font-size:.83rem;color:var(--text2)}
+.udyam-badge strong{color:var(--orange)}
+
+/* ══════════════════════════════════════════
+   SERVICES
+══════════════════════════════════════════ */
+#services{background:var(--bg)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;margin-top:56px}
+.svc-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:32px;transition:all .35s cubic-bezier(.4,0,.2,1);position:relative;overflow:hidden;cursor:default;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.svc-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(249,115,22,.05),transparent);opacity:0;transition:opacity .35s ease}
+.svc-card:hover{border-color:var(--orange);transform:translateY(-6px);box-shadow:var(--card-shadow)}
+.svc-card:hover::before{opacity:1}
+.svc-icon{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,rgba(249,115,22,.2),rgba(245,166,35,.1));display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:20px;border:1px solid rgba(249,115,22,.25)}
+.svc-title{font-size:1.1rem;margin-bottom:10px;font-family:'Syne',sans-serif;font-weight:700;color:var(--text)}
+.svc-problem{font-size:.85rem;color:var(--orange);font-weight:600;display:flex;align-items:flex-start;gap:6px;margin-bottom:10px}
+.svc-for{font-size:.82rem;color:var(--text2);margin-top:12px;font-style:italic}
+.svc-for strong{color:var(--text3);font-style:normal}
+
+/* ══════════════════════════════════════════
+   HOW IT WORKS
+══════════════════════════════════════════ */
+#how{background:var(--bg2)}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:60px;position:relative}
+.step{text-align:center;padding:32px 24px;position:relative;z-index:1;transition:all .35s ease}
+.step:hover{transform:translateY(-6px)}
+.step-num{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--orange),var(--gold));display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:1.2rem;color:#fff;margin:0 auto 20px;box-shadow:var(--step-shadow)}
+.step-title{font-size:1rem;margin-bottom:8px;font-family:'Syne',sans-serif;font-weight:700;color:var(--text)}
+.step-desc{font-size:.88rem;color:var(--text2)}
+
+/* ══════════════════════════════════════════
+   CASE STUDIES
+══════════════════════════════════════════ */
+#cases{background:var(--bg)}
+.cases-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:28px;margin-top:56px}
+.case-card{background:var(--card);border:1px solid var(--border);border-radius:22px;overflow:hidden;transition:all .35s ease;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.case-card:hover{border-color:var(--orange);transform:translateY(-5px);box-shadow:var(--card-shadow)}
+.case-header{padding:28px 28px 0;display:flex;align-items:center;justify-content:space-between}
+.case-brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.3rem;color:var(--text)}
+.case-tag{font-size:.78rem;font-family:'Syne',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.1em;background:var(--badge-bg);color:var(--orange);padding:4px 12px;border-radius:50px;border:1px solid var(--border)}
+.case-body{padding:20px 28px 28px}
+.case-section{margin-bottom:16px}
+.case-section-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--text2);margin-bottom:4px}
+.case-section-text{font-size:.93rem;color:var(--text2)}
+.case-result{background:rgba(249,115,22,.08);border:1px solid rgba(249,115,22,.2);border-radius:12px;padding:16px;margin-top:20px}
+.case-result-label{font-size:.72rem;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:.14em;margin-bottom:6px}
+.case-result-text{font-size:.93rem;color:var(--text);font-weight:500}
+.case-extra{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.case-pill{font-size:.78rem;background:var(--badge-bg);border:1px solid var(--border-soft);padding:5px 12px;border-radius:50px;color:var(--text2)}
+.other-clients{margin-top:48px;text-align:center}
+.other-clients-title{font-family:'Syne',sans-serif;font-size:1rem;color:var(--text2);margin-bottom:20px;font-weight:600}
+.other-clients-list{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.client-chip{background:var(--card);border:1px solid var(--border);padding:10px 22px;border-radius:50px;font-family:'Syne',sans-serif;font-weight:700;font-size:.9rem;color:var(--text);transition:all .35s ease}
+.client-chip:hover{border-color:var(--orange);color:var(--orange)}
+
+/* ══════════════════════════════════════════
+   INDUSTRIES
+══════════════════════════════════════════ */
+#industries{background:var(--bg2)}
+.ind-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px;margin-top:48px}
+.ind-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px 22px;text-align:center;transition:all .35s ease;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.ind-card:hover{border-color:var(--orange);transform:translateY(-4px);box-shadow:0 8px 24px var(--glow)}
+.ind-icon{font-size:2.2rem;margin-bottom:14px}
+.ind-name{font-family:'Syne',sans-serif;font-weight:700;font-size:.95rem;color:var(--text)}
+.ind-desc{font-size:.82rem;color:var(--text2);margin-top:6px}
+
+/* ══════════════════════════════════════════
+   WHY CHOOSE US
+══════════════════════════════════════════ */
+#why{background:var(--bg)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;margin-top:56px}
+.why-card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:30px;transition:all .35s ease;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.why-card:hover{border-color:var(--orange);transform:translateY(-4px);box-shadow:0 12px 36px var(--glow)}
+.why-icon{font-size:1.8rem;margin-bottom:16px}
+.why-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;margin-bottom:8px;color:var(--orange)}
+.why-desc{font-size:.88rem;color:var(--text2);line-height:1.55}
+
+/* ══════════════════════════════════════════
+   CREDENTIALS
+══════════════════════════════════════════ */
+#creds{background:var(--creds-bg);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.creds-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:56px}
+.cred-big-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:32px;display:flex;gap:20px;transition:all .35s ease;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.cred-big-card:hover{border-color:var(--orange);box-shadow:0 12px 36px var(--glow)}
+.cred-badge-box{min-width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,rgba(249,115,22,.2),rgba(245,166,35,.1));display:flex;align-items:center;justify-content:center;font-size:1.6rem;border:1px solid rgba(249,115,22,.25)}
+.cred-big-name{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:6px;color:var(--text)}
+.cred-big-desc{font-size:.88rem;color:var(--text2);line-height:1.5}
+.cred-big-why{font-size:.82rem;color:var(--orange);font-weight:600;margin-top:10px;display:flex;align-items:flex-start;gap:6px}
+
+/* ══════════════════════════════════════════
+   FAQ
+══════════════════════════════════════════ */
+#faq{background:var(--bg2)}
+.faq-list{max-width:800px;margin:56px auto 0}
+.faq-item{border:1px solid var(--border);border-radius:14px;margin-bottom:14px;overflow:hidden;transition:all .35s ease}
+.faq-item.open{border-color:var(--orange);box-shadow:0 4px 20px var(--glow)}
+.faq-q{padding:22px 28px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-family:'Syne',sans-serif;font-weight:600;font-size:1rem;background:var(--card);transition:background .35s ease;gap:20px;color:var(--text)}
+.faq-q:hover{background:rgba(249,115,22,.05)}
+.faq-arrow{min-width:28px;height:28px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;transition:all .35s ease;font-size:.85rem;color:var(--orange)}
+.faq-item.open .faq-arrow{transform:rotate(180deg);background:var(--orange);color:#fff;border-color:var(--orange)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .4s ease;background:rgba(249,115,22,.03)}
+.faq-a-inner{padding:0 28px;color:var(--text2);font-size:.95rem;line-height:1.7}
+.faq-item.open .faq-a{max-height:300px}
+.faq-item.open .faq-a-inner{padding:20px 28px}
+
+/* ══════════════════════════════════════════
+   CONTACT
+══════════════════════════════════════════ */
+#contact{background:var(--bg)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;margin-top:56px}
+.contact-info{display:flex;flex-direction:column;gap:20px}
+.contact-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;display:flex;align-items:flex-start;gap:16px;transition:all .35s ease;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.contact-card:hover{border-color:var(--orange);transform:translateX(4px)}
+.contact-icon{width:44px;height:44px;border-radius:12px;background:rgba(249,115,22,.12);display:flex;align-items:center;justify-content:center;font-size:1.2rem;min-width:44px;border:1px solid var(--border)}
+.contact-name{font-family:'Syne',sans-serif;font-weight:700;color:var(--text)}
+.contact-detail{font-size:.88rem;color:var(--text2);margin-top:2px}
+.contact-detail a{color:var(--orange);text-decoration:none}
+.contact-form-wrap{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:36px;box-shadow:0 4px 24px rgba(0,0,0,.04)}
+.form-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;margin-bottom:24px;color:var(--text)}
+.form-group{margin-bottom:18px}
+.form-group label{display:block;font-size:.85rem;font-weight:600;color:var(--text2);margin-bottom:6px;font-family:'Syne',sans-serif}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:var(--input-bg);border:1px solid var(--input-border);border-radius:10px;padding:13px 16px;color:var(--text);font-size:1rem;font-family:'DM Sans',sans-serif;transition:all .35s ease;-webkit-appearance:none;min-height:48px}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(249,115,22,.12)}
+.form-group textarea{resize:vertical;min-height:110px}
+.form-group select option{background:var(--bg2);color:var(--text)}
+.form-submit{width:100%;padding:15px;font-size:1rem}
+
+/* ══════════════════════════════════════════
+   FOOTER
+══════════════════════════════════════════ */
+#footer{background:var(--bg2);border-top:1px solid var(--border);padding:60px 0 28px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-brand{font-family:'Syne',sans-serif;font-weight:800;font-size:1.4rem;margin-bottom:14px}
+.footer-tagline{font-size:.9rem;color:var(--text2);max-width:240px;line-height:1.6}
+.footer-udyam{margin-top:18px;font-size:.78rem;color:var(--text2);display:flex;align-items:center;gap:6px}
+.footer-udyam::before{content:'✦';color:var(--orange)}
+.footer-col-title{font-family:'Syne',sans-serif;font-weight:700;font-size:.9rem;margin-bottom:18px;color:var(--text)}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:.88rem;color:var(--text2);text-decoration:none;transition:color .2s}
+.footer-links a:hover{color:var(--orange)}
+.footer-bottom{border-top:1px solid var(--footer-div);padding-top:24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-copy{font-size:.82rem;color:var(--text2)}
+.footer-love{font-size:.82rem;color:var(--text2)}
+.footer-love span{color:var(--orange)}
+
+/* ══════════════════════════════════════════
+   SCROLL REVEAL
+══════════════════════════════════════════ */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s ease}
+.reveal.revealed{opacity:1;transform:none}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:opacity .7s ease,transform .7s ease}
+.reveal-left.revealed{opacity:1;transform:none}
+.reveal-right{opacity:0;transform:translateX(40px);transition:opacity .7s ease,transform .7s ease}
+.reveal-right.revealed{opacity:1;transform:none}
+
+/* ══════════════════════════════════════════
+   SCROLL TO TOP
+══════════════════════════════════════════ */
+#scrollTop{position:fixed;bottom:28px;right:28px;width:46px;height:46px;background:linear-gradient(135deg,var(--orange),var(--gold));border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:900;opacity:0;transform:translateY(20px);transition:all .35s ease;box-shadow:0 4px 20px rgba(249,115,22,.4);border:none;color:#fff;font-size:1.1rem}
+#scrollTop.visible{opacity:1;transform:translateY(0)}
+#scrollTop:hover{transform:translateY(-3px)}
+
+/* ══════════════════════════════════════════
+   SUCCESS MSG
+══════════════════════════════════════════ */
+.success-msg{display:none;background:rgba(37,211,102,.1);border:1px solid rgba(37,211,102,.3);color:#25d366;padding:14px 20px;border-radius:10px;font-size:.9rem;text-align:center;margin-top:14px}
+
+/* ══════════════════════════════════════════
+   MOBILE STICKY WA
+══════════════════════════════════════════ */
+.mobile-wa-btn{display:none;position:fixed;bottom:0;left:0;width:100%;z-index:950;background:#25d366;color:#fff;text-align:center;padding:15px 20px;font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;text-decoration:none;align-items:center;justify-content:center;gap:8px;box-shadow:0 -4px 20px rgba(0,0,0,.3);letter-spacing:.03em;transition:background .2s}
+.mobile-wa-btn:hover{background:#1fb957}
+@media(max-width:768px){.mobile-wa-btn{display:flex}#footer{padding-bottom:80px}#scrollTop{display:none}}
+
+/* ══════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════ */
+@media(min-width:1280px){.hero-cards-grid{grid-template-columns:1fr 1fr}.services-grid{grid-template-columns:repeat(3,1fr)}.why-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:1024px){.footer-grid{grid-template-columns:1fr 1fr;gap:32px}.steps-grid{grid-template-columns:repeat(2,1fr)}.steps-grid::before{display:none}.creds-grid{grid-template-columns:1fr 1fr}.about-grid{gap:40px}.hero-content{gap:40px}.services-grid{grid-template-columns:repeat(2,1fr)}.why-grid{grid-template-columns:repeat(2,1fr)}.ind-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:768px){
+  .section{padding:64px 0}.container{padding:0 20px}
+  .nav-links,.nav-cta{display:none}.hamburger{display:flex}
+  #navbar{padding:16px 0}#navbar.scrolled{padding:10px 0}
+  #hero{padding-top:80px;min-height:auto;padding-bottom:60px}
+  .hero-content{grid-template-columns:1fr;gap:0}.hero-visual{display:none}
+  .hero-badge{font-size:.78rem;padding:6px 14px}.hero-desc{font-size:1rem;margin:18px 0 28px}
+  .hero-stats{gap:18px;margin-top:32px}.hero-stat-num{font-size:1.35rem}.hero-stat-label{font-size:.72rem}.hero-actions{gap:12px}
+  .about-grid{grid-template-columns:1fr;gap:36px}.about-big-card{padding:28px}.mission-text{font-size:1.15rem}.cred-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .services-grid{grid-template-columns:1fr;gap:16px}.svc-card{padding:24px}
+  .steps-grid{grid-template-columns:1fr 1fr;gap:0}.steps-grid::before{display:none}.step{padding:24px 16px}.step-num{width:52px;height:52px;font-size:1rem}
+  .cases-grid{grid-template-columns:1fr;gap:20px}.case-header{padding:22px 22px 0}.case-body{padding:16px 22px 22px}
+  .ind-grid{grid-template-columns:repeat(2,1fr);gap:14px}.ind-card{padding:22px 16px}
+  .why-grid{grid-template-columns:1fr 1fr;gap:16px}.why-card{padding:22px}
+  .creds-grid{grid-template-columns:1fr;gap:16px}.cred-big-card{padding:22px;gap:14px}
+  .faq-q{padding:18px 20px;font-size:.93rem}.faq-a-inner{font-size:.9rem}.faq-item.open .faq-a-inner{padding:16px 20px}
+  .contact-grid{grid-template-columns:1fr;gap:32px}.contact-form-wrap{padding:24px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:28px}#footer{padding:48px 0 24px}
+  h1{font-size:2rem}h2{font-size:1.6rem}.section-sub{font-size:1rem}
+}
+@media(max-width:480px){
+  .section{padding:52px 0}.container{padding:0 16px}
+  #hero{padding-top:76px;padding-bottom:48px}
+  h1{font-size:1.75rem;line-height:1.2}h2{font-size:1.4rem}
+  .hero-badge{font-size:.73rem}.hero-desc{font-size:.95rem}
+  .hero-actions{flex-direction:column;gap:10px}.hero-actions .btn{width:100%;justify-content:center;padding:14px 20px}
+  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}.hero-stat-num{font-size:1.25rem}
+  .cred-grid{grid-template-columns:1fr 1fr;gap:10px}.cred-card{padding:16px}
+  .steps-grid{grid-template-columns:1fr}.step{padding:20px 16px}
+  .ind-grid{grid-template-columns:repeat(2,1fr);gap:10px}.ind-card{padding:18px 12px}.ind-icon{font-size:1.8rem;margin-bottom:10px}.ind-name{font-size:.85rem}.ind-desc{font-size:.76rem}
+  .why-grid{grid-template-columns:1fr}
+  .creds-grid{grid-template-columns:1fr}.cred-big-card{flex-direction:column;gap:12px;padding:20px}.cred-badge-box{width:48px;height:48px;font-size:1.35rem}
+  .case-header{padding:18px 18px 0;flex-wrap:wrap;gap:8px}.case-body{padding:14px 18px 18px}.case-result{padding:12px}.case-extra{gap:6px}
+  .faq-list{margin-top:32px}.faq-q{padding:16px;font-size:.88rem;gap:12px}.faq-arrow{min-width:24px;height:24px;font-size:.75rem}.faq-item.open .faq-a-inner{padding:14px 16px}
+  .contact-form-wrap{padding:20px}.contact-card{padding:16px;gap:12px}.contact-icon{width:38px;height:38px;min-width:38px;font-size:1rem}
+  .footer-grid{grid-template-columns:1fr;gap:24px}.footer-brand{font-size:1.2rem}.footer-bottom{flex-direction:column;text-align:center;gap:6px}
+  .btn{font-size:.87rem;padding:12px 22px}
+  #scrollTop{bottom:20px;right:16px;width:40px;height:40px;font-size:1rem}
+  .section-label{font-size:.7rem;padding:5px 14px}
+}
+
+/* ══════════════════════════════════════════
+   EXPERIENCE TOGGLE BUTTON
+══════════════════════════════════════════ */
+.exp-toggle{
+  display:inline-flex;align-items:center;gap:6px;
+  font-family:'Syne',sans-serif;font-size:.78rem;font-weight:700;
+  padding:7px 16px;border-radius:50px;border:1px solid #555;
+  background:transparent;color:#888;cursor:pointer;
+  transition:all .35s ease;letter-spacing:.04em;flex-shrink:0;
+}
+.exp-toggle:hover{border-color:#aaa;color:#aaa}
+body.exp-on .exp-toggle{
+  border-color:#FFD700;color:#FFD700;
+  box-shadow:0 0 12px rgba(255,215,0,.45),0 0 24px rgba(255,215,0,.2);
+  animation:expPulse 2s ease-in-out infinite;
+}
+@keyframes expPulse{
+  0%,100%{box-shadow:0 0 12px rgba(255,215,0,.45),0 0 24px rgba(255,215,0,.2)}
+  50%{box-shadow:0 0 20px rgba(255,215,0,.7),0 0 40px rgba(255,215,0,.35)}
+}
+
+
+
+/* ══════════════════════════════════════════
+   PARTICLE FIELD
+══════════════════════════════════════════ */
+.particle-field{
+  position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden;
+  display:none;
+}
+body.exp-on .particle-field{display:block}
+.particle{
+  position:absolute;width:3px;height:3px;border-radius:50%;
+  animation:particleRise var(--dur,8s) var(--delay,0s) ease-in infinite;
+  opacity:0;
+}
+@keyframes particleRise{
+  0%{transform:translateY(0) scale(1);opacity:0}
+  10%{opacity:var(--op,.5)}
+  80%{opacity:var(--op,.5)}
+  100%{transform:translateY(-120px) scale(.4);opacity:0}
+}
+
+/* ══════════════════════════════════════════
+   3D TILT (service cards) — JS-driven
+══════════════════════════════════════════ */
+.svc-card{transform-style:preserve-3d;will-change:transform}
+body.exp-on .svc-card{transition:transform .1s ease,border-color .35s ease,box-shadow .35s ease}
+body:not(.exp-on) .svc-card{transition:all .35s cubic-bezier(.4,0,.2,1)}
+
+/* ══════════════════════════════════════════
+   TYPING CURSOR
+══════════════════════════════════════════ */
+.typing-cursor{
+  display:inline-block;width:3px;background:var(--orange);
+  margin-left:2px;vertical-align:baseline;
+  animation:cursorBlink 1s ease infinite;
+}
+@keyframes cursorBlink{0%,100%{opacity:1}50%{opacity:0}}
+
+/* ══════════════════════════════════════════
+   CUSTOM CURSOR
+══════════════════════════════════════════ */
+.cursor-dot,.cursor-trail{
+  position:fixed;pointer-events:none;border-radius:50%;z-index:9999;
+  display:none;top:0;left:0;transform:translate(-50%,-50%);
+}
+body.exp-on:not(.touch-device) .cursor-dot,
+body.exp-on:not(.touch-device) .cursor-trail{display:block}
+body.exp-on:not(.touch-device){cursor:none}
+.cursor-dot{
+  width:10px;height:10px;
+  background:radial-gradient(circle,#fff,#f97316);
+  box-shadow:0 0 8px 2px rgba(249,115,22,.7);
+  transition:transform .08s ease;
+}
+.cursor-trail{
+  background:rgba(249,115,22,.35);
+}
+
+/* ══════════════════════════════════════════
+   STATS COUNTER
+══════════════════════════════════════════ */
+.hero-stat-num[data-target]{display:inline-block}
+
+/* ══════════════════════════════════════════
+   CINEMATIC SECTION REVEAL (exp mode)
+══════════════════════════════════════════ */
+body.exp-on .reveal:not(.revealed),
+body.exp-on .reveal-left:not(.revealed),
+body.exp-on .reveal-right:not(.revealed){
+  opacity:0;
+}
+
+/* ══════════════════════════════════════════
+   FAQ SMOOTH ACCORDION (exp mode)
+══════════════════════════════════════════ */
+body.exp-on .faq-item.open .faq-q{color:var(--gold)}
+body.exp-on .faq-item.open{border-left:3px solid var(--orange)}
+
+/* ══════════════════════════════════════════
+   EXP OFF — KILL ANIMATIONS
+══════════════════════════════════════════ */
+/* ══ TAGLINES ══ */
+.hero-tagline-main{font-family:'Syne',sans-serif;font-size:clamp(1.2rem,2.8vw,1.75rem);font-weight:800;background:linear-gradient(90deg,#f97316,#FFD700);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin:12px 0 5px;line-height:1.3}
+.hero-tagline-sub{font-family:'DM Sans',sans-serif;font-size:.83rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:#00D4FF;margin-bottom:22px}
+[data-theme="light"] .hero-tagline-sub{color:#0066cc}
+
+/* ══ HOOK STRIP ══ */
+.hook-strip{background:var(--bg2);padding:40px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+[data-theme="light"] .hook-strip{background:linear-gradient(135deg,#fff3ec,#f0f4ff)}
+.hook-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;text-align:center}
+.hook-item{padding:16px 24px;position:relative}
+.hook-item:not(:last-child)::after{content:'';position:absolute;right:0;top:20%;height:60%;width:1px;background:var(--border)}
+.hook-icon{font-size:2rem;margin-bottom:10px}
+.hook-title{font-family:'Syne',sans-serif;font-weight:800;font-size:1rem;color:var(--text);margin-bottom:6px}
+.hook-desc{font-size:.85rem;color:var(--text2);line-height:1.5}
+.hook-result{display:inline-block;margin-top:8px;font-family:'Syne',sans-serif;font-size:.8rem;font-weight:700;color:var(--orange);background:var(--badge-bg);border:1px solid var(--border);padding:3px 12px;border-radius:50px}
+@media(max-width:768px){.hook-grid{grid-template-columns:1fr}.hook-item:not(:last-child)::after{display:none}.hook-item:not(:last-child){border-bottom:1px solid var(--border)}}
+
+/* ══ LIGHT THEME SECTION GRADIENTS ══ */
+[data-theme="light"] #about{background:linear-gradient(180deg,#fafaf8 0%,#fff3ec 100%)}
+[data-theme="light"] #services{background:linear-gradient(180deg,#fff3ec 0%,#f0f4ff 100%)}
+[data-theme="light"] #how{background:linear-gradient(180deg,#f0f4ff 0%,#fafaf8 100%)}
+[data-theme="light"] #cases{background:linear-gradient(180deg,#fafaf8 0%,#fef9f5 100%)}
+[data-theme="light"] #industries{background:linear-gradient(180deg,#fef9f5 0%,#f4f8ff 100%)}
+[data-theme="light"] #why{background:linear-gradient(180deg,#f4f8ff 0%,#fff8f3 100%)}
+[data-theme="light"] #creds{background:linear-gradient(135deg,#fef9f5,#f0f4ff)}
+[data-theme="light"] #faq{background:linear-gradient(180deg,#fafaf8 0%,#fff3ec 100%)}
+[data-theme="light"] #contact{background:linear-gradient(180deg,#fff3ec 0%,#fafaf8 100%)}
+[data-theme="light"] #footer{background:linear-gradient(180deg,#f4f0eb,#fafaf8)}
+
+/* ══ 9:16 MOBILE HERO FIX ══ */
+@media(max-width:480px){
+  #hero{min-height:100svh;padding-top:72px;padding-bottom:40px;display:flex;align-items:center}
+  .hero-content{display:flex;flex-direction:column;gap:0}
+  .hero-badge{font-size:.72rem;padding:5px 12px;margin-bottom:16px}
+  h1{font-size:1.65rem;line-height:1.2}
+  .hero-tagline-main{font-size:1.05rem;margin:8px 0 4px}
+  .hero-tagline-sub{font-size:.72rem;margin-bottom:16px}
+  .hero-desc{font-size:.92rem;margin:14px 0 22px}
+  .hero-actions{flex-direction:column;gap:10px}
+  .hero-actions .btn{width:100%;justify-content:center;padding:14px 18px}
+  .hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+  .hero-stat-num{font-size:1.2rem}
+  .hero-stat-label{font-size:.68rem}
+}
+
+/* ══ EXPERIENCE — STREAMLINED (orb + reveal only, no heavy cursor trail on mobile) ══ */
+body:not(.exp-on) .cursor-dot,
+body:not(.exp-on) .cursor-trail{display:none!important}
+@media(max-width:768px){
+  .cursor-dot,.cursor-trail{display:none!important}
+  body.exp-on{cursor:auto!important}
+}
+
+/* ══ READING PROGRESS BAR ══ */
+#progressBar{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,#f97316,#FFD700,#00D4FF);z-index:2000;transition:width .15s linear;border-radius:0 2px 2px 0}
+
+/* ══ STAR FIELD ══ */
+.star-field{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.star{position:absolute;border-radius:50%;background:#fff;animation:starTwinkle var(--sd,3s) var(--ss,0s) ease-in-out infinite}
+@keyframes starTwinkle{0%,100%{opacity:var(--so,.3);transform:scale(1)}50%{opacity:.9;transform:scale(1.5)}}
+.star.flare{background:radial-gradient(circle,#fff 0%,rgba(249,115,22,.5) 60%,transparent 100%);animation:flarePulse var(--sd,4s) var(--ss,0s) ease-in-out infinite}
+@keyframes flarePulse{0%,100%{opacity:.15;transform:scale(1)}50%{opacity:.7;transform:scale(2.5)}}
+[data-theme="light"] .star{background:rgba(249,115,22,.35);animation:starTwinkle var(--sd,3s) var(--ss,0s) ease-in-out infinite}
+[data-theme="light"] .star.flare{background:radial-gradient(circle,rgba(249,115,22,.7),transparent)}
+
+/* ══ HERO CENTERED REDESIGN ══ */
+#hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;padding-top:100px;padding-bottom:80px;text-align:center}
+.hero-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;max-width:860px;margin:0 auto;width:100%}
+.hero-title{text-align:center;max-width:800px}
+.hero-desc{text-align:center;max-width:580px;margin:16px auto 28px}
+.hero-actions{justify-content:center}
+.hero-tagline-main,.hero-tagline-sub{text-align:center}
+
+/* rotating words in headline */
+.hero-rotate-wrap{display:inline-block;overflow:hidden;vertical-align:bottom;height:1.15em}
+.hero-rotate{display:flex;flex-direction:column;animation:rotateCycle 9s ease-in-out infinite}
+.hero-rotate span{display:block;height:1.15em;line-height:1.15;color:var(--orange)}
+@keyframes rotateCycle{0%,22%{transform:translateY(0)}33%,55%{transform:translateY(-1.15em)}66%,88%{transform:translateY(-2.3em)}100%{transform:translateY(0)}}
+
+/* stats as horizontal pill bar */
+.hero-stats-bar{display:flex;margin-top:44px;animation:fadeUp .7s .45s both;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--card);width:100%;max-width:680px;box-shadow:0 4px 24px rgba(0,0,0,.06)}
+.hero-stat-item{flex:1;padding:16px 10px;text-align:center;border-right:1px solid var(--border);transition:background .3s ease;cursor:default}
+.hero-stat-item:last-child{border-right:none}
+.hero-stat-item:hover{background:rgba(249,115,22,.07)}
+.hero-stat-num{font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;color:var(--orange);display:block;line-height:1}
+.hero-stat-label{font-size:.68rem;color:var(--text2);text-transform:uppercase;letter-spacing:.09em;margin-top:5px;display:block;line-height:1.3}
+
+/* hide old hero visual and old stats */
+.hero-visual{display:none!important}
+.hero-stats{display:none!important}
+
+/* scroll cue */
+.scroll-indicator{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:5px;z-index:2;animation:fadeUp 1s 1.2s both}
+.scroll-indicator span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text2)}
+.scroll-arrow{width:20px;height:20px;border-right:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(45deg);animation:scrollBounce 1.5s ease-in-out infinite;margin-top:2px}
+@keyframes scrollBounce{0%,100%{opacity:.4;transform:rotate(45deg) translateY(0)}50%{opacity:1;transform:rotate(45deg) translateY(6px)}}
+
+/* ══ FIX EXP MODE — LIGHT THEME ══ */
+[data-theme="light"] .exp-toggle{border-color:#bbb;color:#888;background:transparent}
+[data-theme="light"] body.exp-on .exp-toggle{border-color:#f97316;color:#f97316;background:rgba(249,115,22,.08);box-shadow:0 0 14px rgba(249,115,22,.25)}
+[data-theme="light"] body.exp-on:not(.touch-device){cursor:none}
+[data-theme="light"] .cursor-dot{background:radial-gradient(circle,#f97316,#b34500);box-shadow:0 0 8px rgba(249,115,22,.6)}
+[data-theme="light"] .cursor-trail{background:rgba(249,115,22,.2)}
+[data-theme="light"] .typing-cursor{background:var(--orange)}
+[data-theme="light"] body.exp-on .faq-item.open{border-left:3px solid var(--orange)}
+[data-theme="light"] body.exp-on .faq-item.open .faq-q{color:var(--orange)}
+
+/* ══ MOBILE 9:16 FINAL ══ */
+@media(max-width:600px){
+  #hero{padding-top:76px;padding-bottom:56px;min-height:100svh}
+  .hero-stats-bar{flex-wrap:wrap;border-radius:12px;max-width:100%}
+  .hero-stat-item{min-width:50%;border-bottom:1px solid var(--border)}
+  .hero-stat-item:nth-child(2n){border-right:none}
+  .hero-stat-item:nth-last-child(-n+2){border-bottom:none}
+  h1{font-size:1.7rem!important}
+  .hero-tagline-main{font-size:1rem}
+  .scroll-indicator{display:none}
+}
+</style>
+</head>
+<body>
+<div id="progressBar"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo"><span class="logo-ads">ADS</span><span class="logo-4">4</span><span class="logo-you">YOU</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#cases">Results</a></li>
+      <li><a href="#how">Process</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle light / dark mode">
+        <span class="toggle-thumb" id="toggleThumb">🌙</span>
+      </button>
+      <button class="exp-toggle" id="expToggle" aria-label="Toggle experience mode" title="Toggle immersive experience">✦ Experience</button>
+      <a href="https://wa.me/917799368960?text=Hi%2C%20I%27d%20like%20a%20free%20consultation%20from%20ads4you" target="_blank" class="btn btn-primary" style="padding:10px 22px;font-size:.87rem">WhatsApp Us Free</a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <span class="mobile-close" id="mobileClose">✕</span>
+  <a href="#services" class="mobile-link">Services</a>
+  <a href="#cases" class="mobile-link">Results</a>
+  <a href="#how" class="mobile-link">Process</a>
+  <a href="#about" class="mobile-link">About</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+  <div class="mobile-toggle-row">
+    <span class="mobile-toggle-label" id="mobileToggleLabel">Dark Mode</span>
+    <button class="theme-toggle" id="themeToggleMob" aria-label="Toggle theme">
+      <span class="toggle-thumb" id="toggleThumbMob">🌙</span>
+    </button>
+  </div>
+  <a href="https://wa.me/917799368960?text=Hi%2C%20I%27d%20like%20a%20free%20consultation%20from%20ads4you" target="_blank" class="btn btn-primary" style="margin-top:8px">WhatsApp Us Free</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="floating-orb orb1"></div>
+  <div class="floating-orb orb2"></div>
+  <div id="particleField" class="particle-field"></div>
+  <!-- STAR FIELD -->
+  <div class="star-field" id="starField"></div>
+  <div class="container" style="position:relative;z-index:2;width:100%;display:flex;flex-direction:column;align-items:center">
+    <div class="hero-content">
+      <div class="hero-badge" style="animation:fadeUp .6s both"><span class="badge-dot"></span>AI Automation Studio · Wakad, Pune · Udyam Registered</div>
+      <h1 class="hero-title" style="animation:fadeUp .7s .1s both">
+        We Help Your Business Stop <em>Losing Time</em><br>to Work That <em>AI Can Do Instantly</em>
+      </h1>
+      <p class="hero-tagline-main" style="animation:fadeUp .7s .18s both">You name it, we build it.</p>
+      <p class="hero-tagline-sub" style="animation:fadeUp .7s .22s both">Let's superpower your business with AI</p>
+      <p class="hero-desc" style="animation:fadeUp .7s .28s both">WhatsApp bots · AI chatbots · Workflow automation · Billing systems · Websites — built for small businesses, agencies & construction firms in Pune. Delivered in 3–7 days.</p>
+      <div class="hero-actions" style="animation:fadeUp .7s .34s both">
+        <a href="https://wa.me/917799368960?text=Hi%2C%20I%27d%20like%20a%20free%20consultation%20from%20ads4you" target="_blank" class="btn btn-wa"><span>💬</span> Get Free Consultation</a>
+        <a href="#services" class="btn btn-outline">See What We Build →</a>
+      </div>
+      <!-- STATS BAR -->
+      <div class="hero-stats-bar">
+        <div class="hero-stat-item"><span class="hero-stat-num">90s</span><span class="hero-stat-label">Lead Capture Time</span></div>
+        <div class="hero-stat-item"><span class="hero-stat-num">3–7</span><span class="hero-stat-label">Day Delivery</span></div>
+        <div class="hero-stat-item"><span class="hero-stat-num">50%</span><span class="hero-stat-label">Advance Only</span></div>
+        <div class="hero-stat-item"><span class="hero-stat-num">₹0</span><span class="hero-stat-label">API Costs</span></div>
+      </div>
+    </div>
+  </div>
+  <!-- SCROLL CUE -->
+  <div class="scroll-indicator">
+    <span>Scroll to explore</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <div class="marquee-item">WhatsApp Bots</div><div class="marquee-item">n8n Workflows</div><div class="marquee-item">AI Chatbots</div><div class="marquee-item">Billing Automation</div><div class="marquee-item">Free LLMs</div><div class="marquee-item">Lead Automation</div><div class="marquee-item">Udyam Registered</div><div class="marquee-item">3–7 Day Delivery</div><div class="marquee-item">GeM Listed Vendor</div>
+    <div class="marquee-item">WhatsApp Bots</div><div class="marquee-item">n8n Workflows</div><div class="marquee-item">AI Chatbots</div><div class="marquee-item">Billing Automation</div><div class="marquee-item">Free LLMs</div><div class="marquee-item">Lead Automation</div><div class="marquee-item">Udyam Registered</div><div class="marquee-item">3–7 Day Delivery</div><div class="marquee-item">GeM Listed Vendor</div>
+  </div>
+</div>
+
+<!-- HOOK STRIP -->
+<div class="hook-strip">
+  <div class="container">
+    <div class="hook-grid">
+      <div class="hook-item">
+        <div class="hook-icon">🤖</div>
+        <div class="hook-title">We Build AI Systems</div>
+        <div class="hook-desc">WhatsApp bots, chatbots, workflow automation, billing systems — built specifically for your business problem.</div>
+        <span class="hook-result">Delivered in 3–7 days</span>
+      </div>
+      <div class="hook-item">
+        <div class="hook-icon">💸</div>
+        <div class="hook-title">You Save Time & Money</div>
+        <div class="hook-desc">Businesses we work with save 6–8 hours per week, cut reporting from 3 hours to 4 minutes, and eliminate manual billing entirely.</div>
+        <span class="hook-result">Real results. Not promises.</span>
+      </div>
+      <div class="hook-item">
+        <div class="hook-icon">🏛️</div>
+        <div class="hook-title">We Are Government Verified</div>
+        <div class="hook-desc">Udyam MSME registered, GeM listed, NSIC B2B empanelled, Skill India certified. Pay 50% to start — rest after you approve.</div>
+        <span class="hook-result">Zero risk. Full accountability.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <div class="about-text">
+          <span class="section-label">About Us</span>
+          <h2 class="section-title">Built for Business Owners Who Are <span class="tag-orange">Done Wasting Time</span></h2>
+          <p>ads4you is a Pune-based AI Automation Studio. We work directly with business owners — not IT departments — to solve the everyday operational problems that drain time, money, and energy.</p>
+          <p style="margin-top:14px">Whether it's a WhatsApp bot that qualifies leads at 2 AM, an automated invoice system that needs zero manual input, or a workflow that connects your tools so your team stops copy-pasting data — we build it, we test it, we deliver it.</p>
+          <p style="margin-top:14px">No bloated SaaS subscriptions. No per-token API bills. No vague "digital transformation" promises. Just working systems, delivered fast.</p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:28px">Talk to Us Free →</a>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="about-big-card">
+          <div class="mission-text">"Your team's time is too valuable to spend on tasks a <span>machine can do in seconds.</span>"</div>
+          <div class="udyam-badge">✦ <strong>Udyam Reg: UDYAM-MH-26-1092780</strong> — Verified MSME</div>
+          <div class="cred-grid" style="margin-top:28px">
+            <div class="cred-card"><div class="cred-icon">🏛️</div><div class="cred-name">Udyam Certified</div><div class="cred-desc">Govt. registered MSME — accountability you can verify.</div></div>
+            <div class="cred-card"><div class="cred-icon">🛒</div><div class="cred-name">GeM Listed</div><div class="cred-desc">Government e-Marketplace vendor — trusted for public sector.</div></div>
+            <div class="cred-card"><div class="cred-icon">🏢</div><div class="cred-name">NSIC B2B</div><div class="cred-desc">Empanelled for B2B partnerships — credible at every scale.</div></div>
+            <div class="cred-card"><div class="cred-icon">🎓</div><div class="cred-name">Skill India</div><div class="cred-desc">Ministry-certified expertise in AI & automation delivery.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Our Services</span>
+      <h2 class="section-title">7 Ways We Save Your Business <span class="tag-orange">Time & Money</span></h2>
+      <p class="section-sub mx-auto">Every service is built around one question: what operational problem is costing your business the most right now?</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card reveal"><div class="svc-icon">💬</div><div class="svc-title">WhatsApp & Telegram Bot Development</div><div class="svc-problem">⚡ Problem: Your team manually replies to the same questions 40× a day — and misses leads after hours.</div><p style="font-size:.9rem">We build bots that qualify leads, answer FAQs, follow up automatically, and capture enquiries 24/7 — even when your office is closed.</p><div class="svc-for"><strong>Best for:</strong> Sales teams, service businesses, agencies drowning in chat volume</div></div>
+      <div class="svc-card reveal"><div class="svc-icon">⚙️</div><div class="svc-title">Business Automation (n8n Workflows)</div><div class="svc-problem">⚡ Problem: Your CRM, ad platforms, spreadsheets, and WhatsApp don't talk to each other — so your team bridges the gap manually.</div><p style="font-size:.9rem">We connect your tools into one automated system. Leads flow automatically. Reports generate themselves. No more copy-paste data entry.</p><div class="svc-for"><strong>Best for:</strong> Businesses using 3+ disconnected tools, agencies managing multiple ad accounts</div></div>
+      <div class="svc-card reveal"><div class="svc-icon">🌐</div><div class="svc-title">Website Development & Deployment</div><div class="svc-problem">⚡ Problem: Your current website is slow, not mobile-friendly, or built on bloated page builders that nobody can edit.</div><p style="font-size:.9rem">Fast, mobile-first websites with clean code. No page-builder overhead. Hosted on cPanel, loads in under 2 seconds. Looks credible to every prospect.</p><div class="svc-for"><strong>Best for:</strong> SMBs wanting a professional web presence, businesses losing leads to a slow site</div></div>
+      <div class="svc-card reveal"><div class="svc-icon">🤖</div><div class="svc-title">AI Chatbot Integration</div><div class="svc-problem">⚡ Problem: You want AI-powered support on your website — but you don't want to pay per-token API bills every month.</div><p style="font-size:.9rem">We integrate AI chatbots using free LLMs — no recurring API costs. Handles FAQs, lead capture, and customer support around the clock.</p><div class="svc-for"><strong>Best for:</strong> Businesses wanting smart automation without ongoing AI subscription costs</div></div>
+      <div class="svc-card reveal"><div class="svc-icon">🧾</div><div class="svc-title">Billing & Invoice Automation</div><div class="svc-problem">⚡ Problem: Month-end is chaos — manual invoices, forgotten follow-ups, and reconciliation that takes days.</div><p style="font-size:.9rem">Automated invoice generation, WhatsApp/email delivery, payment reminders, and month-end reconciliation. Zero manual input required.</p><div class="svc-for"><strong>Best for:</strong> Contractors, service providers, wholesalers who invoice regularly</div></div>
+      <div class="svc-card reveal"><div class="svc-icon">🔧</div><div class="svc-title">System Optimization & Audit</div><div class="svc-problem">⚡ Problem: Your automation setup was built in a rush — fragile, undocumented, and only one person understands how it works.</div><p style="font-size:.9rem">We audit your existing workflows, rebuild what's fragile, and document everything so your team can maintain it independently.</p><div class="svc-for"><strong>Best for:</strong> Businesses with existing automations that keep breaking or slowing down</div></div>
+      <div class="svc-card reveal"><div class="svc-icon">🧠</div><div class="svc-title">AI Bot Setup & Deployment (Free LLMs)</div><div class="svc-problem">⚡ Problem: You want the power of AI but refuse to pay ₹10,000+/month in API bills forever.</div><p style="font-size:.9rem">We deploy self-hosted AI models (Ollama, LLaMA, Mistral) on your own infrastructure — powerful AI, zero ongoing API costs, full data privacy.</p><div class="svc-for"><strong>Best for:</strong> Businesses wanting AI permanently, without vendor lock-in or monthly fees</div></div>
+    </div>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <a href="https://wa.me/917799368960?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20service" target="_blank" class="btn btn-primary">💬 Discuss Your Requirement Free</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Our Process</span>
+      <h2 class="section-title">From First Call to <span class="tag-orange">Live System</span> in 6 Steps</h2>
+    </div>
+    <div class="steps-grid reveal">
+      <div class="step"><div class="step-num">1</div><div class="step-title">Discovery</div><div class="step-desc">Free consultation. We understand your business, your team's pain points, and what outcome you actually need.</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-title">Proposal</div><div class="step-desc">A clear scope document outlining exactly what we'll build, the timeline, and what success looks like. No vague promises.</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-title">Build</div><div class="step-desc">We build the system. You're kept in the loop with progress updates. 50% advance paid here to confirm the project.</div></div>
+      <div class="step"><div class="step-num">4</div><div class="step-title">Test</div><div class="step-desc">Full testing in a staging environment. We stress-test every edge case before anything goes live.</div></div>
+      <div class="step"><div class="step-num">5</div><div class="step-title">Deliver</div><div class="step-desc">You review and approve. Remaining 50% paid only after you're satisfied. Then we deploy to your live environment.</div></div>
+      <div class="step"><div class="step-num">6</div><div class="step-title">Support</div><div class="step-desc">Post-delivery support included. We train your team, document the system, and are available if anything needs adjustment.</div></div>
+    </div>
+    <div style="text-align:center;margin-top:48px" class="reveal">
+      <a href="https://wa.me/917799368960?text=I%27d%20like%20to%20start%20a%20free%20discovery%20call" target="_blank" class="btn btn-wa">💬 Start With a Free Discovery Call</a>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="cases" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Real Results</span>
+      <h2 class="section-title">What Happens When <span class="tag-orange">Automation Works</span></h2>
+      <p class="section-sub mx-auto">These aren't estimates. These are actual outcomes from real businesses we've worked with.</p>
+    </div>
+    <div class="cases-grid">
+      <div class="case-card reveal">
+        <div class="case-header"><div class="case-brand">AgencyPing</div><div class="case-tag">WhatsApp Bot</div></div>
+        <div class="case-body">
+          <div class="case-section"><div class="case-section-label">The Problem</div><div class="case-section-text">Sales team manually handling every incoming lead enquiry via WhatsApp. Leads arriving after working hours fell through entirely. Each sales exec spending 6–8 hours/week just on initial lead responses.</div></div>
+          <div class="case-section"><div class="case-section-label">What We Built</div><div class="case-section-text">End-to-end WhatsApp lead automation — auto-qualify, auto-respond, auto-schedule. Active 24/7, no human required for first-response flow.</div></div>
+          <div class="case-result"><div class="case-result-label">📊 Result</div><div class="case-result-text">Complete lead capture under 90 seconds. 6–8 hours/week saved per sales exec. Zero missed leads outside working hours.</div></div>
+          <div class="case-extra"><div class="case-pill">Zero missed leads</div><div class="case-pill">24/7 coverage</div><div class="case-pill">90s response</div></div>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-header"><div class="case-brand">FlowDesk</div><div class="case-tag">Workflow</div></div>
+        <div class="case-body">
+          <div class="case-section"><div class="case-section-label">The Problem</div><div class="case-section-text">Every Monday, a senior team member spent 3 hours pulling Meta + Google Ads performance data from multiple dashboards, formatting it, and emailing it to clients.</div></div>
+          <div class="case-section"><div class="case-section-label">What We Built</div><div class="case-section-text">Fully automated Monday reporting workflow — data pulled from Meta and Google Ads, formatted, and delivered automatically every Monday morning.</div></div>
+          <div class="case-result"><div class="case-result-label">📊 Result</div><div class="case-result-text">Weekly reporting time cut from 3 hours to 4 minutes. Senior resource fully freed for strategy work.</div></div>
+          <div class="case-extra"><div class="case-pill">3h → 4 minutes</div><div class="case-pill">Meta + Google</div><div class="case-pill">Auto-delivery</div></div>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-header"><div class="case-brand">InvoiceFlow</div><div class="case-tag">Billing</div></div>
+        <div class="case-body">
+          <div class="case-section"><div class="case-section-label">The Problem</div><div class="case-section-text">Manual invoice creation every month, WhatsApp/email delivery done by hand, payment reminders forgotten, month-end reconciliation taking hours with spreadsheets.</div></div>
+          <div class="case-section"><div class="case-section-label">What We Built</div><div class="case-section-text">Complete billing automation — auto-generate invoices, auto-deliver via WhatsApp and email, auto-send reminders, auto-reconcile at month end.</div></div>
+          <div class="case-result"><div class="case-result-label">📊 Result</div><div class="case-result-text">Zero manual invoice input. Month-end reconciliation down to under 5 minutes.</div></div>
+          <div class="case-extra"><div class="case-pill">Zero manual input</div><div class="case-pill">5-min reconciliation</div><div class="case-pill">Auto-reminders</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="other-clients reveal">
+      <div class="other-clients-title">Also worked with:</div>
+      <div class="other-clients-list">
+        <div class="client-chip">DNS Builders &amp; Developers</div>
+        <div class="client-chip">Nirmala Associates</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px" class="reveal">
+      <a href="https://wa.me/917799368960?text=I%20want%20results%20like%20these%20for%20my%20business" target="_blank" class="btn btn-primary">💬 I Want Results Like These</a>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIES -->
+<section id="industries" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Industries We Serve</span>
+      <h2 class="section-title">We Work With Businesses <span class="tag-orange">Across Sectors</span></h2>
+      <p class="section-sub mx-auto">Automation isn't just for tech companies. If your business has repetitive tasks, we can automate them.</p>
+    </div>
+    <div class="ind-grid">
+      <div class="ind-card reveal"><div class="ind-icon">🏪</div><div class="ind-name">Small Businesses</div><div class="ind-desc">Sole proprietors and growing SMBs who need systems without enterprise budgets.</div></div>
+      <div class="ind-card reveal"><div class="ind-icon">🏗️</div><div class="ind-name">Construction &amp; Contractors</div><div class="ind-desc">Builders, developers, and contractors managing projects, billing, and site communication.</div></div>
+      <div class="ind-card reveal"><div class="ind-icon">📱</div><div class="ind-name">Digital &amp; Social Media Agencies</div><div class="ind-desc">Agencies handling multiple ad accounts and client reporting that eats into billable hours.</div></div>
+      <div class="ind-card reveal"><div class="ind-icon">🛠️</div><div class="ind-name">Local Service Businesses</div><div class="ind-desc">Clinics, salons, consultancies — businesses with high enquiry volume but limited staff.</div></div>
+      <div class="ind-card reveal"><div class="ind-icon">🏭</div><div class="ind-name">Manufacturers &amp; Wholesalers</div><div class="ind-desc">B2B businesses with complex order, billing, and follow-up workflows that need automation.</div></div>
+      <div class="ind-card reveal" style="border-color:rgba(249,115,22,.3)"><div class="ind-icon">🏛️</div><div class="ind-name">Government &amp; Institutions</div><div class="ind-desc">GeM &amp; NSIC empanelled — we serve government bodies and institutional clients with verified credentials.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why" class="section" style="background:var(--bg2)">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Why Choose Us</span>
+      <h2 class="section-title">What Makes Working With Us <span class="tag-orange">Different</span></h2>
+      <p class="section-sub mx-auto">We're not a freelancer who disappears after delivery. We're not an agency that inflates scope. Here's the deal.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon">🎯</div><div class="why-title">Free Consultation — No Commitment</div><div class="why-desc">We talk, understand your problem, and give you a clear picture before you pay a rupee. No pressure, no sales pitch.</div></div>
+      <div class="why-card reveal"><div class="why-icon">⚡</div><div class="why-title">3–7 Day Delivery</div><div class="why-desc">Most projects are live within one working week. We don't run month-long projects for work that should take days.</div></div>
+      <div class="why-card reveal"><div class="why-icon">💰</div><div class="why-title">50% Advance — Rest After Delivery</div><div class="why-desc">You pay 50% to start, and the remaining 50% only after you review and approve the finished work. Zero risk.</div></div>
+      <div class="why-card reveal"><div class="why-icon">🔒</div><div class="why-title">Registered Business — Not a Freelancer</div><div class="why-desc">Udyam MSME registered. GeM vendor. NSIC empanelled. You're working with a credible, accountable business entity.</div></div>
+      <div class="why-card reveal"><div class="why-icon">🛡️</div><div class="why-title">Post-Delivery Support Included</div><div class="why-desc">We train your team, document the system, and provide support after go-live. Handover is clean and complete.</div></div>
+      <div class="why-card reveal"><div class="why-icon">🆓</div><div class="why-title">Zero Ongoing API Costs</div><div class="why-desc">We use free LLMs and open-source automation tools wherever possible — no hidden monthly bills after we deliver.</div></div>
+    </div>
+    <div style="text-align:center;margin-top:44px" class="reveal">
+      <a href="https://wa.me/917799368960?text=Hi%2C%20let%27s%20schedule%20a%20free%20consultation" target="_blank" class="btn btn-wa">💬 Let's Talk — It's Free</a>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section id="creds" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Credentials</span>
+      <h2 class="section-title">Verified. Registered. <span class="tag-orange">Accountable.</span></h2>
+      <p class="section-sub mx-auto">These credentials mean you're working with a real, government-verified business — not an anonymous vendor.</p>
+    </div>
+    <div class="creds-grid">
+      <div class="cred-big-card reveal"><div class="cred-badge-box">🏛️</div><div><div class="cred-big-name">Udyam Registration</div><div class="cred-big-desc">UDYAM-MH-26-1092780 — Government of India certified MSME. Legally registered and fully accountable under the MSME Development Act.</div><div class="cred-big-why">✦ What it means for you: You're hiring a legally recognized business, not an individual with no accountability.</div></div></div>
+      <div class="cred-big-card reveal"><div class="cred-badge-box">🛒</div><div><div class="cred-big-name">GeM Listed Vendor</div><div class="cred-big-desc">Listed on Government e-Marketplace (GeM) — the official procurement platform for central and state government departments.</div><div class="cred-big-why">✦ What it means for you: Government and PSU clients can onboard us through official procurement channels without paperwork hassle.</div></div></div>
+      <div class="cred-big-card reveal"><div class="cred-badge-box">🏢</div><div><div class="cred-big-name">NSIC B2B Empanelment</div><div class="cred-big-desc">National Small Industries Corporation B2B empanelled — recognized for B2B collaborations and partnerships with larger enterprises and institutions.</div><div class="cred-big-why">✦ What it means for you: We meet the credibility standards required for institutional and enterprise-level business relationships.</div></div></div>
+      <div class="cred-big-card reveal"><div class="cred-badge-box">🎓</div><div><div class="cred-big-name">Skill India Certified</div><div class="cred-big-desc">Ministry of Skill Development certified in AI and automation domains. Formally recognized expertise, not just self-declared.</div><div class="cred-big-why">✦ What it means for you: Our technical skills have been independently assessed and certified by a government body.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">FAQ</span>
+      <h2 class="section-title">Straight Answers to <span class="tag-orange">Real Questions</span></h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><div class="faq-q">Do I need to be technical to work with you?<div class="faq-arrow">▾</div></div><div class="faq-a"><div class="faq-a-inner">Not at all. We handle everything technical. You tell us the problem in plain language — "I want customers to get an automatic reply on WhatsApp" — and we translate that into a working system. You review the result, not the code.</div></div></div>
+      <div class="faq-item"><div class="faq-q">How much does it cost?<div class="faq-arrow">▾</div></div><div class="faq-a"><div class="faq-a-inner">Every project is scoped individually based on your requirements. We don't publish fixed prices because two businesses asking for the same thing often have very different actual needs. The consultation is free — we'll give you a clear number after understanding your problem.</div></div></div>
+      <div class="faq-item"><div class="faq-q">What's the payment structure?<div class="faq-arrow">▾</div></div><div class="faq-a"><div class="faq-a-inner">Simple: 50% advance to begin the project, 50% after you review and approve the final delivery. You don't pay the second half until you're satisfied with what we've built. No hidden charges, no milestone-based billing complexity.</div></div></div>
+      <div class="faq-item"><div class="faq-q">How long does delivery take?<div class="faq-arrow">▾</div></div><div class="faq-a"><div class="faq-a-inner">Most projects are delivered in 3–7 business days. Complex multi-system integrations may take up to 2 weeks. We agree on a delivery timeline before you pay anything, and we stick to it.</div></div></div>
+      <div class="faq-item"><div class="faq-q">Will I need to pay monthly fees after you build the system?<div class="faq-arrow">▾</div></div><div class="faq-a"><div class="faq-a-inner">In most cases, no. We specifically design systems using free and open-source tools — free LLMs, self-hosted automation — to avoid locking you into monthly API or subscription costs. If a third-party tool is genuinely required, we'll tell you upfront what it costs.</div></div></div>
+      <div class="faq-item"><div class="faq-q">What happens if something breaks after delivery?<div class="faq-arrow">▾</div></div><div class="faq-a"><div class="faq-a-inner">Post-delivery support is included. We document everything we build and provide your team with what they need to manage it. If something breaks due to our build, we fix it. We also offer ongoing maintenance arrangements for businesses that want it.</div></div></div>
+      <div class="faq-item"><div class="faq-q">Can you work with government or institutional clients?<div class="faq-arrow">▾</div></div><div class="faq-a"><div class="faq-a-inner">Yes. We're Udyam registered, GeM listed, and NSIC B2B empanelled. Government departments and PSUs can onboard us through GeM procurement. We have the required credentials for formal institutional engagements.</div></div></div>
+      <div class="faq-item"><div class="faq-q">We already have some automation. Can you improve it?<div class="faq-arrow">▾</div></div><div class="faq-a"><div class="faq-a-inner">Yes — that's exactly what our System Optimization service is for. We audit what you have, identify what's fragile or inefficient, rebuild it properly, and document everything so your team is no longer dependent on one person to keep it running.</div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:36px" class="reveal">
+      <a href="https://wa.me/917799368960?text=I%20have%20a%20question%20about%20ads4you" target="_blank" class="btn btn-outline">Have another question? Ask us on WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section" style="background:var(--bg2)">
+  <div class="container">
+    <div class="text-center reveal">
+      <span class="section-label">Contact Us</span>
+      <h2 class="section-title">Start With a <span class="tag-orange">Free Conversation</span></h2>
+      <p class="section-sub mx-auto">Tell us your problem. We'll tell you if and how we can solve it. No commitment, no sales pressure.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-card reveal-left"><div class="contact-icon">👤</div><div><div class="contact-name">Pavan Rekha</div><div class="contact-detail">Founder — ads4you AI Automation Studio</div></div></div>
+        <div class="contact-card reveal-left"><div class="contact-icon">💬</div><div><div class="contact-name">WhatsApp (Fastest Response)</div><div class="contact-detail"><a href="https://wa.me/917799368960" target="_blank">+91 77993 68960</a></div></div></div>
+        <div class="contact-card reveal-left"><div class="contact-icon">📧</div><div><div class="contact-name">Email</div><div class="contact-detail"><a href="mailto:ads4you@zohomail.com">ads4you@zohomail.com</a></div></div></div>
+        <div class="contact-card reveal-left"><div class="contact-icon">📍</div><div><div class="contact-name">Location</div><div class="contact-detail">Wakad, Pune, Maharashtra</div></div></div>
+        <a href="https://wa.me/917799368960?text=Hi%20ads4you%2C%20I%27d%20like%20a%20free%20consultation" target="_blank" class="btn btn-wa reveal-left" style="width:100%;justify-content:center;margin-top:8px"><span>💬</span> WhatsApp Us — Get Free Consultation</a>
+      </div>
+      <div class="contact-form-wrap reveal-right">
+        <div class="form-title">Send Us a Message</div>
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-group"><label>Your Name *</label><input type="text" id="fname" placeholder="Rajan Sharma" required/></div>
+          <div class="form-group"><label>Phone / WhatsApp *</label><input type="tel" id="phone" placeholder="+91 98765 43210" required/></div>
+          <div class="form-group"><label>Business Name</label><input type="text" id="biz" placeholder="Your Company Pvt. Ltd."/></div>
+          <div class="form-group"><label>I'm interested in</label>
+            <select id="service">
+              <option value="">Select a service...</option>
+              <option>WhatsApp / Telegram Bot</option>
+              <option>Business Automation (n8n)</option>
+              <option>Website Development</option>
+              <option>AI Chatbot Integration</option>
+              <option>Billing &amp; Invoice Automation</option>
+              <option>System Optimization</option>
+              <option>Free LLM AI Bot Deployment</option>
+              <option>Not sure — need advice</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Tell us your problem (optional)</label><textarea id="msg" placeholder="Briefly describe the problem you want to solve..."></textarea></div>
+          <button type="submit" class="btn btn-primary form-submit">Send Message →</button>
+          <div class="success-msg" id="successMsg">✅ Message received! We'll respond on WhatsApp within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-ads">ADS</span><span class="logo-4">4</span><span class="logo-you">YOU</span></div>
+        <div class="footer-tagline">AI Automation Studio building bots, workflows, and smart systems for businesses that want to stop wasting time.</div>
+        <div class="footer-udyam">UDYAM-MH-26-1092780 · GeM · NSIC · Skill India</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links"><li><a href="#services">WhatsApp Bots</a></li><li><a href="#services">n8n Automation</a></li><li><a href="#services">AI Chatbots</a></li><li><a href="#services">Billing Systems</a></li><li><a href="#services">Website Dev</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <ul class="footer-links"><li><a href="#about">About Us</a></li><li><a href="#cases">Case Studies</a></li><li><a href="#creds">Credentials</a></li><li><a href="#how">Our Process</a></li><li><a href="#faq">FAQ</a></li></ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links"><li><a href="https://wa.me/917799368960" target="_blank">WhatsApp: +91 77993 68960</a></li><li><a href="mailto:ads4you@zohomail.com">ads4you@zohomail.com</a></li><li><a href="#contact">Wakad, Pune, Maharashtra</a></li></ul>
+        <a href="https://wa.me/917799368960?text=Hi%2C%20I%27d%20like%20a%20free%20consultation" target="_blank" class="btn btn-wa" style="margin-top:18px;padding:11px 22px;font-size:.85rem">💬 WhatsApp Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 ads4you AI Automation Studio. All rights reserved.</div>
+      <div class="footer-love">Built with <span>♥</span> in Wakad, Pune</div>
+    </div>
+  </div>
+</footer>
+
+<button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top">↑</button>
+<a href="https://wa.me/917799368960?text=Hi%2C%20I%27d%20like%20a%20free%20consultation%20from%20ads4you" target="_blank" class="mobile-wa-btn" aria-label="WhatsApp us"><span>💬</span> WhatsApp Us Free</a>
+
+<!-- CUSTOM CURSOR -->
+<div id="cursorDot" class="cursor-dot"></div>
+<div id="cursorTrail1" class="cursor-trail"></div>
+<div id="cursorTrail2" class="cursor-trail"></div>
+<div id="cursorTrail3" class="cursor-trail"></div>
+<div id="cursorTrail4" class="cursor-trail"></div>
+<div id="cursorTrail5" class="cursor-trail"></div>
+
+<script>
+/* ── THEME ── */
+const html=document.documentElement;
+const t1=document.getElementById('themeToggle');
+const t2=document.getElementById('themeToggleMob');
+const th1=document.getElementById('toggleThumb');
+const th2=document.getElementById('toggleThumbMob');
+const ml=document.getElementById('mobileToggleLabel');
+function getT(){return localStorage.getItem('a4y-theme')||'dark'}
+function applyT(t){
+  html.setAttribute('data-theme',t);
+  localStorage.setItem('a4y-theme',t);
+  const icon=t==='dark'?'🌙':'☀️';
+  th1.textContent=icon;th2.textContent=icon;
+  ml.textContent=t==='dark'?'Dark Mode':'Light Mode';
+}
+function toggle(){applyT(getT()==='dark'?'light':'dark')}
+applyT(getT());
+t1.addEventListener('click',toggle);
+t2.addEventListener('click',toggle);
+
+/* ── NAVBAR ── */
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',window.scrollY>60);
+  document.getElementById('scrollTop').classList.toggle('visible',window.scrollY>400);
+});
+
+/* ── HAMBURGER ── */
+const hb=document.getElementById('hamburger');
+const mm=document.getElementById('mobileMenu');
+const mc=document.getElementById('mobileClose');
+hb.addEventListener('click',()=>mm.classList.add('open'));
+mc.addEventListener('click',()=>mm.classList.remove('open'));
+document.querySelectorAll('.mobile-link').forEach(l=>l.addEventListener('click',()=>mm.classList.remove('open')));
+
+/* ── SCROLL REVEAL ── */
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('revealed');obs.unobserve(e.target)}});
+},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
+
+/* ── FAQ ── */
+document.querySelectorAll('.faq-q').forEach(q=>{
+  q.addEventListener('click',()=>{
+    const item=q.parentElement,open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+});
+
+/* ── FORM ── */
+function handleSubmit(e){
+  e.preventDefault();
+  const n=document.getElementById('fname').value,p=document.getElementById('phone').value,b=document.getElementById('biz').value,s=document.getElementById('service').value,m=document.getElementById('msg').value;
+  const txt=`Hi ads4you!%0A%0AName: ${encodeURIComponent(n)}%0APhone: ${encodeURIComponent(p)}%0ABusiness: ${encodeURIComponent(b||'N/A')}%0AService: ${encodeURIComponent(s||'General Enquiry')}%0AMessage: ${encodeURIComponent(m||'No message')}`;
+  window.open(`https://wa.me/917799368960?text=${txt}`,'_blank');
+  document.getElementById('successMsg').style.display='block';
+}
+
+/* ══════════════════════════════════════════
+   EXPERIENCE MODE
+══════════════════════════════════════════ */
+const body=document.body;
+const expBtn=document.getElementById('expToggle');
+const isTouch=('ontouchstart' in window)||navigator.maxTouchPoints>0;
+if(isTouch) body.classList.add('touch-device');
+
+/* ── STATE VARS (declared before applyExp) ── */
+var tiltCards=[];
+var typingDone=false;
+var cursorActive=false;
+var countersInit=false;
+var mouseX=0,mouseY=0;
+
+function getExp(){return localStorage.getItem('a4y-exp')==='on'}
+function applyExp(on){
+  body.classList.toggle('exp-on',on);
+  localStorage.setItem('a4y-exp',on?'on':'off');
+  if(on){
+    buildParticles();
+    initTilt();
+    initTyping();
+    initCursor();
+    initCounters();
+  } else {
+    disableTilt();
+    restoreCursor();
+  }
+}
+expBtn.addEventListener('click',()=>applyExp(!getExp()));
+applyExp(getExp());
+
+/* ── PARTICLES ── */
+function buildParticles(){
+  var field=document.getElementById('particleField');
+  if(!field||field.children.length>0) return;
+  var colors=['rgba(249,115,22,VAL)','rgba(255,215,0,VAL)','rgba(255,255,255,VAL)'];
+  for(var i=0;i<40;i++){
+    var p=document.createElement('div');
+    p.className='particle';
+    var col=colors[i%3].replace('VAL',(Math.random()*.5+.2).toFixed(2));
+    p.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;background:'+col+';--dur:'+(Math.random()*8+5).toFixed(1)+'s;--delay:'+(Math.random()*8).toFixed(1)+'s;--op:'+(Math.random()*.4+.2).toFixed(2)+';';
+    field.appendChild(p);
+  }
+}
+
+/* ── 3D TILT ── */
+function initTilt(){
+  if(isTouch) return;
+  tiltCards=document.querySelectorAll('.svc-card');
+  tiltCards.forEach(function(card){
+    card.addEventListener('mousemove',onTiltMove);
+    card.addEventListener('mouseleave',onTiltLeave);
+  });
+}
+function onTiltMove(e){
+  if(!body.classList.contains('exp-on')) return;
+  var card=this;
+  var r=card.getBoundingClientRect();
+  var x=e.clientX-r.left,y=e.clientY-r.top;
+  var cx=r.width/2,cy=r.height/2;
+  var rotY=((x-cx)/cx)*8;
+  var rotX=-((y-cy)/cy)*8;
+  card.style.transform='perspective(800px) rotateX('+rotX+'deg) rotateY('+rotY+'deg) translateY(-6px)';
+  var inner=card.querySelector('.svc-icon');
+  if(inner) inner.style.transform='translateX('+(rotY*-1.5)+'px) translateY('+(rotX*1.5)+'px)';
+}
+function onTiltLeave(){
+  this.style.transition='transform 0.5s ease,border-color .35s ease,box-shadow .35s ease';
+  this.style.transform='';
+  var inner=this.querySelector('.svc-icon');
+  if(inner) inner.style.transform='';
+  var self=this;
+  setTimeout(function(){ self.style.transition=''; },500);
+}
+function disableTilt(){
+  tiltCards.forEach(function(card){
+    card.removeEventListener('mousemove',onTiltMove);
+    card.removeEventListener('mouseleave',onTiltLeave);
+    card.style.transform='';
+    card.style.transition='';
+  });
+  tiltCards=[];
+}
+
+/* ── TYPING ANIMATION ── */
+function initTyping(){
+  if(typingDone) return;
+  typingDone=true;
+  var h1=document.querySelector('.hero-title');
+  if(!h1) return;
+  var text=h1.textContent;
+  h1.innerHTML='';
+  var cursor=document.createElement('span');
+  cursor.className='typing-cursor';
+  cursor.textContent='|';
+  h1.appendChild(cursor);
+  var i=0;
+  function typeChar(){
+    if(i<text.length){
+      cursor.before(document.createTextNode(text[i]));
+      i++;
+      setTimeout(typeChar,60);
+    } else {
+      setTimeout(function(){
+        cursor.style.transition='opacity 1s ease';
+        cursor.style.opacity='0';
+        setTimeout(function(){cursor.remove();},1000);
+      },3000);
+    }
+  }
+  typeChar();
+}
+
+/* ── CUSTOM CURSOR ── */
+var dot=document.getElementById('cursorDot');
+var trails=[
+  document.getElementById('cursorTrail1'),
+  document.getElementById('cursorTrail2'),
+  document.getElementById('cursorTrail3'),
+  document.getElementById('cursorTrail4'),
+  document.getElementById('cursorTrail5')
+];
+var trailSizes=[8,7,5,4,3];
+var trailPos=trails.map(function(){return{x:0,y:0};});
+
+function initCursor(){
+  if(isTouch||cursorActive) return;
+  cursorActive=true;
+  trails.forEach(function(t,i){
+    t.style.width=trailSizes[i]+'px';
+    t.style.height=trailSizes[i]+'px';
+    t.style.opacity=(1-(i*0.15)).toFixed(2);
+  });
+  document.addEventListener('mousemove',moveCursor);
+  animateTrail();
+}
+function moveCursor(e){
+  mouseX=e.clientX;mouseY=e.clientY;
+  dot.style.left=mouseX+'px';
+  dot.style.top=mouseY+'px';
+}
+function animateTrail(){
+  if(!body.classList.contains('exp-on')){requestAnimationFrame(animateTrail);return;}
+  trailPos.forEach(function(p,i){
+    var target=i===0?{x:mouseX,y:mouseY}:trailPos[i-1];
+    p.x+=(target.x-p.x)*0.3;
+    p.y+=(target.y-p.y)*0.3;
+    trails[i].style.left=p.x+'px';
+    trails[i].style.top=p.y+'px';
+  });
+  requestAnimationFrame(animateTrail);
+}
+function restoreCursor(){
+  document.body.style.cursor='';
+}
+
+/* ── STATS COUNTER ── */
+function initCounters(){
+  if(countersInit) return;
+  countersInit=true;
+  var statEls=document.querySelectorAll('.hero-stat-num');
+  if(!statEls.length) return;
+  var data=[
+    {el:statEls[0],target:90,suffix:'s',prefix:''},
+    {el:statEls[1],target:7,suffix:'',prefix:'3–'},
+    {el:statEls[2],target:50,suffix:'%',prefix:''},
+    {el:statEls[3],target:0,suffix:'₹',prefix:''}
+  ];
+  var cObs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        var d=null;
+        for(var i=0;i<data.length;i++){if(data[i].el===e.target){d=data[i];break;}}
+        if(d) countUp(d);
+        cObs.unobserve(e.target);
+      }
+    });
+  },{threshold:0.5});
+  data.forEach(function(d){cObs.observe(d.el);});
+}
+function countUp(d){
+  if(d.target===0){d.el.textContent=d.prefix+'0'+d.suffix;return;}
+  var dur=1500,start=performance.now();
+  function step(now){
+    var p=Math.min((now-start)/dur,1);
+    var ease=1-Math.pow(1-p,3);
+    var val=Math.round(ease*d.target);
+    d.el.textContent=d.prefix+val+d.suffix;
+    if(p<1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+/* ── STAR FIELD ── */
+(function(){
+  var sf=document.getElementById('starField');
+  if(!sf) return;
+  var count=55,html='';
+  for(var i=0;i<count;i++){
+    var x=Math.random()*100,y=Math.random()*100;
+    var size=Math.random()<0.15?Math.random()*4+3:Math.random()*2+1;
+    var dur=(Math.random()*3+2).toFixed(1);
+    var delay=(Math.random()*5).toFixed(1);
+    var op=(Math.random()*.4+.15).toFixed(2);
+    var isFlare=Math.random()<0.12;
+    html+='<div class="star'+(isFlare?' flare':'')+'" style="left:'+x+'%;top:'+y+'%;width:'+size+'px;height:'+size+'px;--sd:'+dur+'s;--ss:'+delay+'s;--so:'+op+'"></div>';
+  }
+  sf.innerHTML=html;
+})();
+
+/* ── READING PROGRESS BAR ── */
+(function(){
+  var bar=document.getElementById('progressBar');
+  if(!bar) return;
+  window.addEventListener('scroll',function(){
+    var scrolled=window.scrollY;
+    var total=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(total>0?(scrolled/total*100):0)+'%';
+  },{passive:true});
+})();
+
+</script>
+</body>
+</html>
